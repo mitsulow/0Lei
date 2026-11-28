@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-11-28T19:01:11.596468+00:00",
+  "timestamp": "2026-11-28T19:15:54.392995+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.98,
+      "hz": 8.12,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.83,
-      "q": 5.96
+      "amp": 4.14,
+      "q": 5.53
     },
     "F2": {
       "hz": 14.06,
       "confidence": 30,
       "calibration": "ocr",
       "amp": 6.36,
-      "q": 10.13
+      "q": 9.47
     },
     "F3": {
       "hz": 19.96,
@@ -27,7 +27,7 @@
       "q": 7.6
     },
     "F4": {
-      "hz": 25.21,
+      "hz": 25.03,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 2.1,
@@ -40,31 +40,27 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F2",
-  "notes": "F1は7.98Hzで基準よりやや高め (+0.15Hz)。F2・F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は8.12Hzで基準よりやや高め (+0.29Hz)。F2・F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 4.02,
-    "tomsk_hour": 2.02,
+    "japan_hour": 4.25,
+    "tomsk_hour": 2.25,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 341,
-    "F3": 121,
+    "F2": 356,
+    "F3": 136,
     "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.0419,
-  "updated_jst": "2026-11-29 04:01 JST",
+  "distance_to_target_hz": 0.0981,
+  "updated_jst": "2026-11-29 04:15 JST",
   "events": [
-    {
-      "type": "f1_above_8.0",
-      "at": "2026-10-10T18:30:55.472950+00:00"
-    },
     {
       "type": "f1_above_8.0",
       "at": "2026-10-10T20:15:46.772682+00:00"
@@ -460,6 +456,10 @@
     {
       "type": "f1_above_8.0",
       "at": "2026-11-28T18:31:04.020522+00:00"
+    },
+    {
+      "type": "f1_above_8.0",
+      "at": "2026-11-28T19:15:54.392995+00:00"
     }
   ],
   "condition": "calm",
