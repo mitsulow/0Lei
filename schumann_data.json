@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-11-29T17:16:04.359860+00:00",
+  "timestamp": "2026-11-29T17:30:51.863152+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.33,
+      "hz": 7.74,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 5.52,
-      "q": 6.9
+      "amp": 4.08,
+      "q": 5.6
     },
     "F2": {
-      "hz": 14.05,
+      "hz": 13.88,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 5.83,
+      "amp": 4.37,
       "q": 11.18
     },
     "F3": {
-      "hz": 19.76,
-      "confidence": 95,
+      "hz": 19.58,
+      "confidence": 30,
       "calibration": "ocr",
-      "amp": 9.89,
-      "q": 7.2
+      "amp": 3.73,
+      "q": 6.68
     },
     "F4": {
-      "hz": 25.6,
+      "hz": 25.7,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 2.1,
-      "q": 6.82
+      "amp": 1.75,
+      "q": 6.3
     },
     "F5": {
       "hz": null,
@@ -39,27 +39,27 @@
     }
   },
   "amplitude_level": "unknown",
-  "strongest_mode": "F2",
-  "notes": "F1は7.33Hzで基準よりやや低め (-0.50Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "strongest_mode": "F1",
+  "notes": "F1は7.74Hzで基準よりやや低め (-0.09Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 2.27,
-    "tomsk_hour": 0.27,
+    "japan_hour": 2.5,
+    "tomsk_hour": 0.5,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
-    "F1": 0,
-    "F2": 0,
-    "F3": 0,
-    "F4": 0
+    "F1": 16,
+    "F2": 26,
+    "F3": 361,
+    "F4": 16
   },
-  "source_unchanged": true,
+  "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.6919,
-  "updated_jst": "2026-11-30 02:16 JST",
+  "distance_to_target_hz": -0.2819,
+  "updated_jst": "2026-11-30 02:30 JST",
   "events": [
     {
       "type": "f1_above_8.0",
