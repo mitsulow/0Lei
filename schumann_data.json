@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-11-29T02:46:03.397559+00:00",
+  "timestamp": "2026-11-29T03:01:02.657918+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.82,
+      "hz": 7.75,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.45,
-      "q": 5.19
+      "amp": 4.14,
+      "q": 6.72
     },
     "F2": {
       "hz": 13.83,
-      "confidence": 55,
+      "confidence": 45,
       "calibration": "ocr",
       "amp": 3.97,
-      "q": 7.76
+      "q": 9.75
     },
     "F3": {
       "hz": 20.04,
@@ -27,11 +27,11 @@
       "q": 7.2
     },
     "F4": {
-      "hz": 25.8,
+      "hz": 25.72,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 2.1,
-      "q": 6.56
+      "q": 6.95
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.82Hzで基準値7.83Hz付近と安定。F2・F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.75Hzで基準よりやや低め (-0.08Hz)。F2・F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 11.77,
-    "tomsk_hour": 9.77,
+    "japan_hour": 12.02,
+    "tomsk_hour": 10.02,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 196,
-    "F3": 316,
-    "F4": 16
+    "F2": 211,
+    "F3": 331,
+    "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.2019,
-  "updated_jst": "2026-11-29 11:46 JST",
+  "distance_to_target_hz": -0.2719,
+  "updated_jst": "2026-11-29 12:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -464,7 +464,7 @@
   ],
   "condition": "calm",
   "condition_metrics": {
-    "bright_frac": 0.0021,
+    "bright_frac": 0.0042,
     "max_run_px": 1,
     "window_cols": 480
   }
