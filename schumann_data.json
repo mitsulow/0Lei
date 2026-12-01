@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-01T05:45:43.183475+00:00",
+  "timestamp": "2026-12-01T06:01:06.481555+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.56,
+      "hz": 7.29,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 5.84,
-      "q": 5.6
+      "amp": 6.16,
+      "q": 7.5
     },
     "F2": {
-      "hz": 13.25,
+      "hz": 13.43,
       "confidence": 60,
       "calibration": "static-fallback",
-      "amp": 3.0,
-      "q": 11.59
+      "amp": 6.75,
+      "q": 11.51
     },
     "F3": {
-      "hz": 19.99,
-      "confidence": 35,
+      "hz": 19.84,
+      "confidence": 95,
       "calibration": "ocr",
       "amp": 5.0,
       "q": 7.0
     },
     "F4": {
-      "hz": 25.06,
+      "hz": 24.91,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 2.2,
-      "q": 7.23
+      "q": 7.25
     },
     "F5": {
       "hz": null,
@@ -39,27 +39,27 @@
     }
   },
   "amplitude_level": "unknown",
-  "strongest_mode": "F1",
-  "notes": "F1は7.56Hzで基準よりやや低め (-0.27Hz)。F3は2時間以上更新なし。F2は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
+  "strongest_mode": "F3",
+  "notes": "F1は7.29Hzで基準よりやや低め (-0.54Hz)。F2は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 14.75,
-    "tomsk_hour": 12.75,
+    "japan_hour": 15.02,
+    "tomsk_hour": 13.02,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 41,
-    "F3": 266,
-    "F4": 16
+    "F2": 26,
+    "F3": 26,
+    "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.4619,
-  "updated_jst": "2026-12-01 14:45 JST",
+  "distance_to_target_hz": -0.7319,
+  "updated_jst": "2026-12-01 15:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -464,7 +464,7 @@
   ],
   "condition": "active",
   "condition_metrics": {
-    "bright_frac": 0.0708,
+    "bright_frac": 0.0646,
     "max_run_px": 12,
     "window_cols": 480
   }
