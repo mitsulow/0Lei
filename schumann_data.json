@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-01T05:31:35.483696+00:00",
+  "timestamp": "2026-12-01T05:45:43.183475+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.61,
+      "hz": 7.56,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.72,
-      "q": 6.0
+      "amp": 5.84,
+      "q": 5.6
     },
     "F2": {
-      "hz": 13.35,
+      "hz": 13.25,
       "confidence": 60,
       "calibration": "static-fallback",
       "amp": 3.0,
-      "q": 7.47
+      "q": 11.59
     },
     "F3": {
       "hz": 19.99,
@@ -27,11 +27,11 @@
       "q": 7.0
     },
     "F4": {
-      "hz": 25.16,
+      "hz": 25.06,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 2.2,
-      "q": 7.09
+      "q": 7.23
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.61Hzで基準よりやや低め (-0.22Hz)。F3は2時間以上更新なし。F2は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.56Hzで基準よりやや低め (-0.27Hz)。F3は2時間以上更新なし。F2は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 14.52,
-    "tomsk_hour": 12.52,
+    "japan_hour": 14.75,
+    "tomsk_hour": 12.75,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
-    "F1": 17,
-    "F2": 27,
-    "F3": 252,
-    "F4": 22
+    "F1": 16,
+    "F2": 41,
+    "F3": 266,
+    "F4": 16
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.4119,
-  "updated_jst": "2026-12-01 14:31 JST",
+  "distance_to_target_hz": -0.4619,
+  "updated_jst": "2026-12-01 14:45 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -464,7 +464,7 @@
   ],
   "condition": "active",
   "condition_metrics": {
-    "bright_frac": 0.0813,
+    "bright_frac": 0.0708,
     "max_run_px": 12,
     "window_cols": 480
   }
