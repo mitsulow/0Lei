@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-01T11:01:23.045899+00:00",
+  "timestamp": "2026-12-01T11:15:49.795233+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.72,
+      "hz": 7.65,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 1.02,
-      "q": 5.2
+      "q": 5.0
     },
     "F2": {
-      "hz": 13.14,
-      "confidence": 50,
+      "hz": 13.51,
+      "confidence": 60,
       "calibration": "static-fallback",
       "amp": 1.08,
-      "q": 8.25
+      "q": 6.35
     },
     "F3": {
-      "hz": 19.62,
-      "confidence": 85,
+      "hz": 19.87,
+      "confidence": 95,
       "calibration": "ocr",
       "amp": 3.77,
-      "q": 7.12
+      "q": 6.47
     },
     "F4": {
-      "hz": 25.86,
+      "hz": 25.63,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 0.25,
-      "q": 6.59
+      "q": 6.54
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.72Hzで基準よりやや低め (-0.11Hz)。F2は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.65Hzで基準よりやや低め (-0.18Hz)。F2は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 20.02,
-    "tomsk_hour": 18.02,
+    "japan_hour": 20.25,
+    "tomsk_hour": 18.25,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 91,
-    "F3": 91,
-    "F4": 31
+    "F2": 31,
+    "F3": 66,
+    "F4": 16
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.3019,
-  "updated_jst": "2026-12-01 20:01 JST",
+  "distance_to_target_hz": -0.3719,
+  "updated_jst": "2026-12-01 20:15 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -462,10 +462,10 @@
       "at": "2026-11-29T21:01:04.950023+00:00"
     }
   ],
-  "condition": "active",
+  "condition": "calm",
   "condition_metrics": {
-    "bright_frac": 0.0542,
-    "max_run_px": 12,
+    "bright_frac": 0.025,
+    "max_run_px": 3,
     "window_cols": 480
   }
 }
