@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T12:45:51.262738+00:00",
+  "timestamp": "2026-12-02T13:01:22.154917+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
@@ -10,28 +10,28 @@
       "confidence": 95,
       "calibration": "ocr",
       "amp": 1.02,
-      "q": 5.28
+      "q": 5.12
     },
     "F2": {
-      "hz": 13.78,
+      "hz": 13.55,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 1.08,
-      "q": 8.3
+      "q": 12.1
     },
     "F3": {
-      "hz": 19.14,
-      "confidence": 85,
+      "hz": 19.89,
+      "confidence": 95,
       "calibration": "ocr",
       "amp": 3.77,
       "q": 6.97
     },
     "F4": {
-      "hz": 25.93,
+      "hz": 25.87,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 0.5,
-      "q": 7.03
+      "q": 5.7
     },
     "F5": {
       "hz": null,
@@ -44,22 +44,22 @@
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 21.75,
-    "tomsk_hour": 19.75,
+    "japan_hour": 22.02,
+    "tomsk_hour": 20.02,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 41,
-    "F3": 101,
+    "F2": 21,
+    "F3": 26,
     "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
   "distance_to_target_hz": -0.4119,
-  "updated_jst": "2026-12-02 21:45 JST",
+  "updated_jst": "2026-12-02 22:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
