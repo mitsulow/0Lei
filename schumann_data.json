@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-06T22:45:53.269202+00:00",
+  "timestamp": "2026-12-06T23:01:02.651335+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.47,
+      "hz": 7.3,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.54,
-      "q": 13.71
+      "amp": 3.86,
+      "q": 10.67
     },
     "F2": {
       "hz": 13.64,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 8.16,
+      "amp": 8.27,
       "q": 15.29
     },
     "F3": {
       "hz": 20.17,
-      "confidence": 75,
-      "calibration": "ocr",
-      "amp": 2.37,
-      "q": 8.63
-    },
-    "F4": {
-      "hz": 25.03,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 1.93,
-      "q": 6.8
+      "amp": 2.37,
+      "q": 8.17
+    },
+    "F4": {
+      "hz": 24.86,
+      "confidence": 95,
+      "calibration": "ocr",
+      "amp": 1.77,
+      "q": 6.17
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F3",
-  "notes": "F1は7.47Hzで基準よりやや低め (-0.36Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.30Hzで基準よりやや低め (-0.53Hz)。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 7.75,
-    "tomsk_hour": 5.75,
+    "japan_hour": 8.02,
+    "tomsk_hour": 6.02,
     "is_day_japan": true,
-    "is_day_tomsk": false
+    "is_day_tomsk": true
   },
   "data_age_min": {
-    "F1": 16,
-    "F2": 26,
-    "F3": 131,
-    "F4": 16
+    "F1": 21,
+    "F2": 41,
+    "F3": 51,
+    "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.5519,
-  "updated_jst": "2026-12-07 07:45 JST",
+  "distance_to_target_hz": -0.7219,
+  "updated_jst": "2026-12-07 08:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
