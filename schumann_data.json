@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-07T00:15:45.348763+00:00",
+  "timestamp": "2026-12-07T00:31:07.122047+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.91,
+      "hz": 8.05,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 2.97,
-      "q": 5.45
+      "amp": 2.71,
+      "q": 5.16
     },
     "F2": {
       "hz": 13.57,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 8.39,
-      "q": 13.74
+      "q": 9.6
     },
     "F3": {
       "hz": 20.16,
@@ -27,11 +27,11 @@
       "q": 7.98
     },
     "F4": {
-      "hz": 24.94,
+      "hz": 24.92,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.22,
-      "q": 25.48
+      "amp": 2.88,
+      "q": 23.92
     },
     "F5": {
       "hz": null,
@@ -39,32 +39,28 @@
     }
   },
   "amplitude_level": "unknown",
-  "strongest_mode": "F1",
-  "notes": "F1は7.91Hzで基準よりやや高め (+0.08Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "strongest_mode": "F3",
+  "notes": "F1は8.05Hzで基準よりやや高め (+0.22Hz)。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 9.25,
-    "tomsk_hour": 7.25,
+    "japan_hour": 9.52,
+    "tomsk_hour": 7.52,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 56,
-    "F3": 36,
+    "F2": 71,
+    "F3": 51,
     "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.1119,
-  "updated_jst": "2026-12-07 09:15 JST",
+  "distance_to_target_hz": 0.0281,
+  "updated_jst": "2026-12-07 09:31 JST",
   "events": [
-    {
-      "type": "f1_above_8.0",
-      "at": "2026-10-14T02:15:42.534039+00:00"
-    },
     {
       "type": "f1_above_8.0",
       "at": "2026-10-14T03:30:54.973104+00:00"
@@ -460,6 +456,10 @@
     {
       "type": "f1_above_8.0",
       "at": "2026-12-06T03:15:47.408798+00:00"
+    },
+    {
+      "type": "f1_above_8.0",
+      "at": "2026-12-07T00:31:07.122047+00:00"
     }
   ],
   "condition": "calm",
