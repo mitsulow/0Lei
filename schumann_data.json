@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-07T17:17:28.283841+00:00",
+  "timestamp": "2026-12-07T17:33:22.798530+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.41,
+      "hz": 7.59,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 3.86,
-      "q": 9.66
+      "q": 8.9
     },
     "F2": {
-      "hz": 13.58,
+      "hz": 13.38,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 6.6,
-      "q": 15.0
+      "amp": 5.9,
+      "q": 13.6
     },
     "F3": {
-      "hz": 20.18,
+      "hz": 20.03,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 19.13,
-      "q": 9.33
+      "amp": 2.25,
+      "q": 9.3
     },
     "F4": {
-      "hz": 25.38,
-      "confidence": 95,
-      "calibration": "ocr",
-      "amp": 1.45,
-      "q": 7.12
+      "hz": 25.43,
+      "confidence": 60,
+      "calibration": "static-fallback",
+      "amp": 1.33,
+      "q": 5.68
     },
     "F5": {
       "hz": null,
@@ -39,27 +39,27 @@
     }
   },
   "amplitude_level": "unknown",
-  "strongest_mode": "F3",
-  "notes": "F1は7.41Hzで基準よりやや低め (-0.42Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "strongest_mode": "F1",
+  "notes": "F1は7.59Hzで基準よりやや低め (-0.24Hz)。F4は軸OCR失敗のため参考値。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 2.28,
-    "tomsk_hour": 0.28,
+    "japan_hour": 2.55,
+    "tomsk_hour": 0.55,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
-    "F1": 0,
-    "F2": 0,
-    "F3": 0,
-    "F4": 0
+    "F1": 18,
+    "F2": 28,
+    "F3": 53,
+    "F4": 23
   },
-  "source_unchanged": true,
+  "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.6119,
-  "updated_jst": "2026-12-08 02:17 JST",
+  "distance_to_target_hz": -0.4319,
+  "updated_jst": "2026-12-08 02:33 JST",
   "events": [
     {
       "type": "f1_above_8.0",
