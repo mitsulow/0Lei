@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-09T11:15:46.881562+00:00",
+  "timestamp": "2026-12-09T11:31:01.596239+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.96,
+      "hz": 8.03,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 4.7,
-      "q": 5.0
+      "q": 5.2
     },
     "F2": {
-      "hz": 13.63,
+      "hz": 13.51,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 6.61,
@@ -27,10 +27,10 @@
       "q": 7.8
     },
     "F4": {
-      "hz": 25.81,
+      "hz": 25.96,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 2.39,
+      "amp": 2.33,
       "q": 6.88
     },
     "F5": {
@@ -40,31 +40,27 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.96Hzで基準よりやや高め (+0.13Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は8.03Hzで基準よりやや高め (+0.20Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 20.25,
-    "tomsk_hour": 18.25,
+    "japan_hour": 20.52,
+    "tomsk_hour": 18.52,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 21,
-    "F3": 216,
-    "F4": 16
+    "F2": 26,
+    "F3": 231,
+    "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.0619,
-  "updated_jst": "2026-12-09 20:15 JST",
+  "distance_to_target_hz": 0.0081,
+  "updated_jst": "2026-12-09 20:31 JST",
   "events": [
-    {
-      "type": "f1_above_8.0",
-      "at": "2026-10-18T03:01:04.551630+00:00"
-    },
     {
       "type": "f1_above_8.0",
       "at": "2026-10-18T04:15:41.466955+00:00"
@@ -460,6 +456,10 @@
     {
       "type": "f1_above_8.0",
       "at": "2026-12-08T22:01:03.193553+00:00"
+    },
+    {
+      "type": "f1_above_8.0",
+      "at": "2026-12-09T11:31:01.596239+00:00"
     }
   ],
   "condition": "calm",
