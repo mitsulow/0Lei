@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-14T17:16:02.438701+00:00",
+  "timestamp": "2026-12-14T17:31:05.654512+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.71,
+      "hz": 7.68,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 5.19,
-      "q": 5.44
+      "amp": 5.08,
+      "q": 6.28
     },
     "F2": {
-      "hz": 13.74,
+      "hz": 13.26,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.78,
-      "q": 11.36
+      "amp": 4.6,
+      "q": 30.62
     },
     "F3": {
       "hz": 19.8,
-      "confidence": 95,
+      "confidence": 35,
       "calibration": "ocr",
-      "amp": 2.67,
+      "amp": 2.39,
       "q": 7.42
     },
     "F4": {
-      "hz": 26.26,
+      "hz": 26.27,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 1.8,
-      "q": 6.09
+      "amp": 1.79,
+      "q": 5.71
     },
     "F5": {
       "hz": null,
@@ -39,27 +39,27 @@
     }
   },
   "amplitude_level": "unknown",
-  "strongest_mode": "F1",
-  "notes": "F1は7.71Hzで基準よりやや低め (-0.12Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "strongest_mode": "F4",
+  "notes": "F1は7.68Hzで基準よりやや低め (-0.15Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 2.27,
-    "tomsk_hour": 0.27,
+    "japan_hour": 2.52,
+    "tomsk_hour": 0.52,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
-    "F1": 0,
-    "F2": 0,
-    "F3": 0,
-    "F4": 0
+    "F1": 16,
+    "F2": 26,
+    "F3": 241,
+    "F4": 21
   },
-  "source_unchanged": true,
+  "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.3119,
-  "updated_jst": "2026-12-15 02:16 JST",
+  "distance_to_target_hz": -0.3419,
+  "updated_jst": "2026-12-15 02:31 JST",
   "events": [
     {
       "type": "f1_above_8.0",
