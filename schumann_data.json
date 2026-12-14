@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-14T10:46:12.828923+00:00",
+  "timestamp": "2026-12-14T11:01:17.458626+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.88,
+      "hz": 8.01,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.61,
+      "amp": 4.9,
       "q": 5.44
     },
     "F2": {
-      "hz": 13.9,
+      "hz": 13.88,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 5.2,
-      "q": 7.4
+      "amp": 5.51,
+      "q": 5.96
     },
     "F3": {
       "hz": 19.82,
@@ -27,11 +27,11 @@
       "q": 6.87
     },
     "F4": {
-      "hz": 25.53,
+      "hz": 25.74,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.0,
-      "q": 8.79
+      "amp": 2.87,
+      "q": 8.49
     },
     "F5": {
       "hz": null,
@@ -40,31 +40,27 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.88Hzで基準値7.83Hz付近と安定。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は8.01Hzで基準よりやや高め (+0.18Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 19.77,
-    "tomsk_hour": 17.77,
+    "japan_hour": 20.02,
+    "tomsk_hour": 18.02,
     "is_day_japan": false,
-    "is_day_tomsk": true
+    "is_day_tomsk": false
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 26,
-    "F3": 121,
-    "F4": 16
+    "F2": 31,
+    "F3": 136,
+    "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.1419,
-  "updated_jst": "2026-12-14 19:46 JST",
+  "distance_to_target_hz": -0.0119,
+  "updated_jst": "2026-12-14 20:01 JST",
   "events": [
-    {
-      "type": "f1_above_8.0",
-      "at": "2026-10-25T22:31:03.221757+00:00"
-    },
     {
       "type": "f1_above_8.0",
       "at": "2026-10-26T19:31:04.069167+00:00"
@@ -460,6 +456,10 @@
     {
       "type": "f1_above_8.0",
       "at": "2026-12-14T03:45:52.346622+00:00"
+    },
+    {
+      "type": "f1_above_8.0",
+      "at": "2026-12-14T11:01:17.458626+00:00"
     }
   ],
   "condition": "calm",
