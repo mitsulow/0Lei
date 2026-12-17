@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-17T03:45:45.245631+00:00",
+  "timestamp": "2026-12-17T04:01:07.448223+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.94,
+      "hz": 8.09,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.05,
-      "q": 5.11
+      "amp": 2.73,
+      "q": 5.19
     },
     "F2": {
       "hz": 13.62,
@@ -27,11 +27,11 @@
       "q": 9.03
     },
     "F4": {
-      "hz": 25.52,
+      "hz": 25.37,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 1.73,
-      "q": 6.28
+      "amp": 1.59,
+      "q": 5.96
     },
     "F5": {
       "hz": null,
@@ -40,31 +40,27 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.94Hzで基準よりやや高め (+0.11Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は8.09Hzで基準よりやや高め (+0.26Hz)。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 12.75,
-    "tomsk_hour": 10.75,
+    "japan_hour": 13.02,
+    "tomsk_hour": 11.02,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 46,
-    "F3": 26,
+    "F2": 61,
+    "F3": 41,
     "F4": 16
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.0819,
-  "updated_jst": "2026-12-17 12:45 JST",
+  "distance_to_target_hz": 0.0681,
+  "updated_jst": "2026-12-17 13:01 JST",
   "events": [
-    {
-      "type": "f1_above_8.0",
-      "at": "2026-10-29T09:30:53.004570+00:00"
-    },
     {
       "type": "f1_above_8.0",
       "at": "2026-10-29T23:30:58.908968+00:00"
@@ -460,6 +456,10 @@
     {
       "type": "f1_above_8.0",
       "at": "2026-12-17T03:01:18.235620+00:00"
+    },
+    {
+      "type": "f1_above_8.0",
+      "at": "2026-12-17T04:01:07.448223+00:00"
     }
   ],
   "condition": "calm",
