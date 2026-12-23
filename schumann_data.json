@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-23T06:49:39.341399+00:00",
+  "timestamp": "2026-12-23T07:01:02.746563+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.44,
+      "hz": 7.5,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 4.47,
-      "q": 6.33
+      "q": 5.95
     },
     "F2": {
-      "hz": 13.82,
+      "hz": 13.96,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 2.8,
@@ -27,10 +27,10 @@
       "q": 8.5
     },
     "F4": {
-      "hz": 25.74,
+      "hz": 25.84,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 1.89,
+      "amp": 1.94,
       "q": 6.33
     },
     "F5": {
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F3",
-  "notes": "F1は7.44Hzで基準よりやや低め (-0.39Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.50Hzで基準よりやや低め (-0.33Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 15.82,
-    "tomsk_hour": 13.82,
+    "japan_hour": 16.02,
+    "tomsk_hour": 14.02,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
-    "F1": 25,
-    "F2": 60,
-    "F3": 190,
-    "F4": 30
+    "F1": 16,
+    "F2": 31,
+    "F3": 201,
+    "F4": 26
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.5819,
-  "updated_jst": "2026-12-23 15:49 JST",
+  "distance_to_target_hz": -0.5219,
+  "updated_jst": "2026-12-23 16:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
