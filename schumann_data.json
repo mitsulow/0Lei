@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-27T22:46:10.421638+00:00",
+  "timestamp": "2026-12-27T23:01:26.942895+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.79,
+      "hz": 7.78,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 6.35,
-      "q": 5.36
+      "amp": 6.98,
+      "q": 5.42
     },
     "F2": {
       "hz": 13.83,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 5.19,
-      "q": 12.8
+      "amp": 11.1,
+      "q": 13.3
     },
     "F3": {
       "hz": 20.23,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.16,
+      "amp": 3.82,
       "q": 22.1
     },
     "F4": {
-      "hz": 25.96,
+      "hz": 26.1,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.18,
-      "q": 11.76
+      "amp": 3.17,
+      "q": 14.84
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.79Hzで基準値7.83Hz付近と安定。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.78Hzで基準値7.83Hz付近と安定。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 7.77,
-    "tomsk_hour": 5.77,
+    "japan_hour": 8.02,
+    "tomsk_hour": 6.02,
     "is_day_japan": true,
-    "is_day_tomsk": false
+    "is_day_tomsk": true
   },
   "data_age_min": {
-    "F1": 16,
-    "F2": 36,
-    "F3": 41,
-    "F4": 16
+    "F1": 17,
+    "F2": 52,
+    "F3": 57,
+    "F4": 17
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.2319,
-  "updated_jst": "2026-12-28 07:46 JST",
+  "distance_to_target_hz": -0.2419,
+  "updated_jst": "2026-12-28 08:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
