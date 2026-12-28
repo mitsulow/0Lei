@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-28T21:15:54.229308+00:00",
+  "timestamp": "2026-12-28T21:31:16.095333+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.97,
+      "hz": 8.01,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 3.41,
@@ -16,7 +16,7 @@
       "hz": 14.39,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 6.14,
+      "amp": 2.72,
       "q": 6.2
     },
     "F3": {
@@ -27,11 +27,11 @@
       "q": 19.6
     },
     "F4": {
-      "hz": 25.25,
+      "hz": 25.23,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 1.65,
-      "q": 6.87
+      "q": 6.12
     },
     "F5": {
       "hz": null,
@@ -40,31 +40,27 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.97Hzで基準よりやや高め (+0.14Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は8.01Hzで基準よりやや高め (+0.18Hz)。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 6.25,
-    "tomsk_hour": 4.25,
+    "japan_hour": 6.52,
+    "tomsk_hour": 4.52,
     "is_day_japan": true,
     "is_day_tomsk": false
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 26,
-    "F3": 36,
+    "F2": 41,
+    "F3": 51,
     "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.0519,
-  "updated_jst": "2026-12-29 06:15 JST",
+  "distance_to_target_hz": -0.0119,
+  "updated_jst": "2026-12-29 06:31 JST",
   "events": [
-    {
-      "type": "f1_above_8.0",
-      "at": "2026-11-01T20:31:04.583701+00:00"
-    },
     {
       "type": "f1_above_8.0",
       "at": "2026-11-12T22:15:47.741279+00:00"
@@ -460,6 +456,10 @@
     {
       "type": "f1_above_8.0",
       "at": "2026-12-28T20:31:07.854485+00:00"
+    },
+    {
+      "type": "f1_above_8.0",
+      "at": "2026-12-28T21:31:16.095333+00:00"
     }
   ],
   "condition": "calm",
