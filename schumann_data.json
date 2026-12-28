@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-28T00:45:43.129959+00:00",
+  "timestamp": "2026-12-28T01:01:12.630681+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.6,
+      "hz": 7.52,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 7.58,
-      "q": 6.29
+      "amp": 8.44,
+      "q": 6.16
     },
     "F2": {
       "hz": 13.97,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 10.65,
+      "amp": 10.41,
       "q": 10.5
     },
     "F3": {
-      "hz": 20.38,
+      "hz": 20.36,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 3.77,
-      "q": 30.83
+      "q": 28.1
     },
     "F4": {
-      "hz": 26.1,
+      "hz": 26.08,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.65,
-      "q": 12.73
+      "amp": 3.76,
+      "q": 15.95
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F3",
-  "notes": "F1は7.60Hzで基準よりやや低め (-0.23Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.52Hzで基準よりやや低め (-0.31Hz)。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 9.75,
-    "tomsk_hour": 7.75,
+    "japan_hour": 10.02,
+    "tomsk_hour": 8.02,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 51,
+    "F2": 66,
     "F3": 31,
     "F4": 16
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.4219,
-  "updated_jst": "2026-12-28 09:45 JST",
+  "distance_to_target_hz": -0.5019,
+  "updated_jst": "2026-12-28 10:01 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -464,7 +464,7 @@
   ],
   "condition": "calm",
   "condition_metrics": {
-    "bright_frac": 0.0021,
+    "bright_frac": 0.0042,
     "max_run_px": 1,
     "window_cols": 480
   }
