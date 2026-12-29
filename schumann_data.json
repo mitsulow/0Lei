@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-29T04:31:11.909594+00:00",
+  "timestamp": "2026-12-29T04:46:01.395245+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.83,
+      "hz": 7.79,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 3.96,
-      "q": 6.19
+      "amp": 3.91,
+      "q": 5.66
     },
     "F2": {
-      "hz": 13.8,
+      "hz": 13.91,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 2.71,
-      "q": 5.6
+      "q": 6.2
     },
     "F3": {
-      "hz": 20.02,
+      "hz": 20.09,
       "confidence": 95,
       "calibration": "ocr",
       "amp": 3.47,
       "q": 19.85
     },
     "F4": {
-      "hz": 24.8,
+      "hz": 25.02,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 2.81,
-      "q": 10.02
+      "amp": 2.65,
+      "q": 7.85
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F1",
-  "notes": "F1は7.83Hzで基準値7.83Hz付近と安定。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.79Hzで基準値7.83Hz付近と安定。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "right",
     "state_jp": "右回転（昼）",
-    "japan_hour": 13.52,
-    "tomsk_hour": 11.52,
+    "japan_hour": 13.77,
+    "tomsk_hour": 11.77,
     "is_day_japan": true,
     "is_day_tomsk": true
   },
   "data_age_min": {
     "F1": 16,
-    "F2": 26,
-    "F3": 26,
-    "F4": 16
+    "F2": 41,
+    "F3": 41,
+    "F4": 21
   },
   "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.1919,
-  "updated_jst": "2026-12-29 13:31 JST",
+  "distance_to_target_hz": -0.2319,
+  "updated_jst": "2026-12-29 13:46 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -464,8 +464,8 @@
   ],
   "condition": "calm",
   "condition_metrics": {
-    "bright_frac": 0.0021,
-    "max_run_px": 1,
+    "bright_frac": 0.0,
+    "max_run_px": 0,
     "window_cols": 480
   }
 }
