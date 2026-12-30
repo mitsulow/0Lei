@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-12-30T17:16:30.289257+00:00",
+  "timestamp": "2026-12-30T17:31:01.087476+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
   "model": "pixel-extraction-v6.1-ocr",
   "modes": {
     "F1": {
-      "hz": 7.42,
+      "hz": 7.61,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.78,
-      "q": 1.18
+      "amp": 4.9,
+      "q": 5.99
     },
     "F2": {
-      "hz": 14.17,
+      "hz": 14.16,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 4.8,
+      "amp": 4.71,
       "q": 5.38
     },
     "F3": {
       "hz": 20.08,
-      "confidence": 95,
+      "confidence": 30,
       "calibration": "ocr",
       "amp": 3.35,
       "q": 48.95
     },
     "F4": {
-      "hz": 25.79,
+      "hz": 25.31,
       "confidence": 95,
       "calibration": "ocr",
-      "amp": 2.36,
-      "q": 6.05
+      "amp": 2.22,
+      "q": 5.97
     },
     "F5": {
       "hz": null,
@@ -40,26 +40,26 @@
   },
   "amplitude_level": "unknown",
   "strongest_mode": "F2",
-  "notes": "F1は7.42Hzで基準よりやや低め (-0.41Hz)。軸目盛りOCR検証つきピクセル解析。",
+  "notes": "F1は7.61Hzで基準よりやや低め (-0.22Hz)。F3は2時間以上更新なし。軸目盛りOCR検証つきピクセル解析。",
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 2.27,
-    "tomsk_hour": 0.27,
+    "japan_hour": 2.52,
+    "tomsk_hour": 0.52,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
   "data_age_min": {
-    "F1": 0,
-    "F2": 0,
-    "F3": 0,
-    "F4": 0
+    "F1": 16,
+    "F2": 56,
+    "F3": 301,
+    "F4": 26
   },
-  "source_unchanged": true,
+  "source_unchanged": false,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
-  "distance_to_target_hz": -0.6019,
-  "updated_jst": "2026-12-31 02:16 JST",
+  "distance_to_target_hz": -0.4119,
+  "updated_jst": "2026-12-31 02:31 JST",
   "events": [
     {
       "type": "f1_above_8.0",
@@ -464,8 +464,8 @@
   ],
   "condition": "calm",
   "condition_metrics": {
-    "bright_frac": 0.0021,
-    "max_run_px": 1,
+    "bright_frac": 0.0,
+    "max_run_px": 0,
     "window_cols": 480
   }
 }
