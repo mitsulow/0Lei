@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T11:45:54.232144+00:00",
+  "timestamp": "2026-12-31T11:56:20.427453+00:00",
   "status": "ok",
   "source_line": "https://sos70.ru/provider.php?file=srf.jpg",
   "source_spectro": "https://sos70.ru/provider.php?file=shm.jpg",
@@ -44,8 +44,8 @@
   "polarization": {
     "state": "left",
     "state_jp": "左回転（夜）",
-    "japan_hour": 20.75,
-    "tomsk_hour": 18.75,
+    "japan_hour": 20.93,
+    "tomsk_hour": 18.93,
     "is_day_japan": false,
     "is_day_tomsk": false
   },
@@ -55,11 +55,11 @@
     "F3": 986,
     "F4": 16
   },
-  "source_unchanged": false,
+  "source_unchanged": true,
   "schema_version": "1.0",
   "target_hz": 8.0219032748,
   "distance_to_target_hz": -0.5319,
-  "updated_jst": "2026-12-31 20:45 JST",
+  "updated_jst": "2026-12-31 20:56 JST",
   "events": [
     {
       "type": "f1_above_8.0",
